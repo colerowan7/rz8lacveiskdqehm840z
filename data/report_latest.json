@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:26:33.708782+00:00",
+  "generated_at": "2026-12-04T07:34:32.082257+00:00",
   "week": 13,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Where is Nas",
@@ -15,21 +15,22 @@
     "ir_filled": 1,
     "ir_open": 2,
     "ir_eligible_on_bench": [
-      "Lamar Jackson"
+      "Lamar Jackson",
+      "Malik Washington"
     ]
   },
   "matchup_projection": {
-    "my_projected": 135.4,
+    "my_projected": 142.1,
     "opponent_projected": 159.7,
-    "margin": -24.3
+    "margin": -17.6
   },
   "top_actions": [
     {
       "category": "start_sit",
       "urgent": true,
-      "impact": 6.7,
-      "headline": "Start Xavier Worthy over Malik Washington",
-      "detail": "Malik Washington is INJURY_RESERVE",
+      "impact": 0,
+      "headline": "Start Harrison Mevis over Harrison Butker",
+      "detail": "Harrison Butker is OUT",
       "ref_id": "swap_0"
     },
     {
@@ -45,7 +46,7 @@
       "urgent": false,
       "impact": 14.4,
       "headline": "Add Deebo Samuel Sr. (WR) - would start immediately",
-      "detail": "Projected for 14.4 pts this week - +14.4 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 16.8 ppg over their last 3 games, for context. This would actually start over your starting WR Malik Washington (0.0 proj) - real points, not just bench depth.",
+      "detail": "Projected for 14.4 pts this week - +14.4 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 16.8 ppg over their last 3 games, for context. This would actually start over your starting WR Xavier Worthy (6.7 proj) - real points, not just bench depth.",
       "ref_id": "waiver_WR_0"
     },
     {
@@ -65,12 +66,12 @@
       "ref_id": "injury_0"
     },
     {
-      "category": "injury_watch",
+      "category": "trending",
       "urgent": false,
-      "impact": 3,
-      "headline": "Joe Burrow (QB): QUESTIONABLE",
-      "detail": "Ankle",
-      "ref_id": "injury_1"
+      "impact": 0.5,
+      "headline": "Brandon McManus (K) is trending on Sleeper",
+      "detail": "361,576 adds in the last 24h - possibly worth a speculative add.",
+      "ref_id": null
     }
   ],
   "injury_flags": [
@@ -81,26 +82,20 @@
       "detail": "Stinger"
     },
     {
-      "player": "Joe Burrow",
-      "slot": "QB",
-      "reason": "QUESTIONABLE",
-      "detail": "Ankle"
-    },
-    {
-      "player": "Malik Washington",
-      "slot": "WR",
-      "reason": "INJURY_RESERVE",
-      "detail": null
+      "player": "Harrison Butker",
+      "slot": "K",
+      "reason": "OUT",
+      "detail": "Coach's Decision"
     }
   ],
   "start_sit": [
     {
-      "slot": "WR",
-      "sit": "Malik Washington",
+      "slot": "K",
+      "sit": "Harrison Butker",
       "sit_projected": 0,
-      "start": "Xavier Worthy",
-      "start_projected": 6.7,
-      "reason": "Malik Washington is INJURY_RESERVE"
+      "start": "Harrison Mevis",
+      "start_projected": 0,
+      "reason": "Harrison Butker is OUT"
     }
   ],
   "waiver_targets": {
@@ -109,7 +104,7 @@
         "name": "Baker Mayfield",
         "pro_team": "TB",
         "projected_points": 31.16,
-        "percent_owned": 24.32,
+        "percent_owned": 27.37,
         "beats_your_weakest_by": 31.2,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -122,12 +117,12 @@
       {
         "name": "J.J. McCarthy",
         "pro_team": "NYG",
-        "projected_points": 30.32,
-        "percent_owned": 32.62,
-        "beats_your_weakest_by": 30.3,
+        "projected_points": 30.44,
+        "percent_owned": 32.05,
+        "beats_your_weakest_by": 30.4,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
-        "reason": "Projected for 30.3 pts this week - +30.3 more than your weakest rostered QB, Lamar Jackson (0.0 proj). Actually averaged 14.7 ppg over their last 3 games, for context. Note: that's still below your starting QB Joe Burrow (40.6 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
+        "reason": "Projected for 30.4 pts this week - +30.4 more than your weakest rostered QB, Lamar Jackson (0.0 proj). Actually averaged 14.7 ppg over their last 3 games, for context. Note: that's still below your starting QB Joe Burrow (40.6 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
         "recent_form": {
           "avg_fantasy_points_ppr": 14.65,
           "games_sample": 3
@@ -137,7 +132,7 @@
         "name": "Michael Penix Jr.",
         "pro_team": "ATL",
         "projected_points": 27.86,
-        "percent_owned": 8.6,
+        "percent_owned": 9.09,
         "beats_your_weakest_by": 27.9,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -153,7 +148,7 @@
         "name": "Austin Ekeler",
         "pro_team": "WSH",
         "projected_points": 10.48,
-        "percent_owned": 14.6,
+        "percent_owned": 15.75,
         "beats_your_weakest_by": 2.0,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -162,6 +157,34 @@
           "avg_fantasy_points_ppr": 7.17,
           "games_sample": 3
         }
+      },
+      {
+        "name": "Devin Singletary",
+        "pro_team": "NYG",
+        "projected_points": 10.3,
+        "percent_owned": 14.93,
+        "beats_your_weakest_by": 1.8,
+        "weakest_player": "Keaton Mitchell",
+        "would_start_this_week": false,
+        "reason": "Projected for 10.3 pts this week - +1.8 more than your weakest rostered RB, Keaton Mitchell (8.5 proj). Actually averaged 1.7 ppg over their last 3 games, for context. Note: that's still below your starting RB Jacory Croskey-Merritt (14.7 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
+        "recent_form": {
+          "avg_fantasy_points_ppr": 1.73,
+          "games_sample": 3
+        }
+      },
+      {
+        "name": "Ameer Abdullah",
+        "pro_team": "JAX",
+        "projected_points": 9.62,
+        "percent_owned": 7.98,
+        "beats_your_weakest_by": 1.1,
+        "weakest_player": "Keaton Mitchell",
+        "would_start_this_week": false,
+        "reason": "Projected for 9.6 pts this week - +1.1 more than your weakest rostered RB, Keaton Mitchell (8.5 proj). Actually averaged 4.2 ppg over their last 2 games, for context. Note: that's still below your starting RB Jacory Croskey-Merritt (14.7 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
+        "recent_form": {
+          "avg_fantasy_points_ppr": 4.25,
+          "games_sample": 2
+        }
       }
     ],
     "WR": [
@@ -169,11 +192,11 @@
         "name": "Deebo Samuel Sr.",
         "pro_team": "SF",
         "projected_points": 14.38,
-        "percent_owned": 83.29,
+        "percent_owned": 83.81,
         "beats_your_weakest_by": 14.4,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
-        "reason": "Projected for 14.4 pts this week - +14.4 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 16.8 ppg over their last 3 games, for context. This would actually start over your starting WR Malik Washington (0.0 proj) - real points, not just bench depth.",
+        "reason": "Projected for 14.4 pts this week - +14.4 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 16.8 ppg over their last 3 games, for context. This would actually start over your starting WR Xavier Worthy (6.7 proj) - real points, not just bench depth.",
         "recent_form": {
           "avg_fantasy_points_ppr": 16.83,
           "games_sample": 3
@@ -182,12 +205,12 @@
       {
         "name": "Josh Cameron",
         "pro_team": "JAX",
-        "projected_points": 12.64,
-        "percent_owned": 35.22,
-        "beats_your_weakest_by": 12.6,
+        "projected_points": 12.45,
+        "percent_owned": 42.89,
+        "beats_your_weakest_by": 12.4,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
-        "reason": "Projected for 12.6 pts this week - +12.6 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 11.3 ppg over their last 3 games, for context. This would actually start over your starting WR Malik Washington (0.0 proj) - real points, not just bench depth.",
+        "reason": "Projected for 12.4 pts this week - +12.4 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 11.3 ppg over their last 3 games, for context. This would actually start over your starting WR Xavier Worthy (6.7 proj) - real points, not just bench depth.",
         "recent_form": {
           "avg_fantasy_points_ppr": 11.3,
           "games_sample": 3
@@ -196,12 +219,12 @@
       {
         "name": "Malachi Fields",
         "pro_team": "NYG",
-        "projected_points": 11.59,
-        "percent_owned": 31.35,
+        "projected_points": 11.58,
+        "percent_owned": 40.2,
         "beats_your_weakest_by": 11.6,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
-        "reason": "Projected for 11.6 pts this week - +11.6 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 12.6 ppg over their last 3 games, for context. This would actually start over your starting WR Malik Washington (0.0 proj) - real points, not just bench depth.",
+        "reason": "Projected for 11.6 pts this week - +11.6 more than your weakest rostered WR, Tre Tucker (0.0 proj). Actually averaged 12.6 ppg over their last 3 games, for context. This would actually start over your starting WR Xavier Worthy (6.7 proj) - real points, not just bench depth.",
         "recent_form": {
           "avg_fantasy_points_ppr": 12.57,
           "games_sample": 3
@@ -213,7 +236,7 @@
         "name": "Packers D/ST",
         "pro_team": "GB",
         "projected_points": 18.35,
-        "percent_owned": 38.89,
+        "percent_owned": 48.44,
         "beats_your_weakest_by": 3.5,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -224,7 +247,7 @@
         "name": "Buccaneers D/ST",
         "pro_team": "TB",
         "projected_points": 18.18,
-        "percent_owned": 58.82,
+        "percent_owned": 66.14,
         "beats_your_weakest_by": 3.3,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -235,7 +258,7 @@
         "name": "Eagles D/ST",
         "pro_team": "PHI",
         "projected_points": 17.99,
-        "percent_owned": 52.24,
+        "percent_owned": 56.89,
         "beats_your_weakest_by": 3.1,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -248,7 +271,7 @@
         "name": "Tyler Bass",
         "pro_team": "BUF",
         "projected_points": 19.29,
-        "percent_owned": 89.3,
+        "percent_owned": 90.67,
         "beats_your_weakest_by": 19.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -259,7 +282,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 18.59,
-        "percent_owned": 42.91,
+        "percent_owned": 55.29,
         "beats_your_weakest_by": 18.6,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -270,7 +293,7 @@
         "name": "Dominic Zvada",
         "pro_team": "NYG",
         "projected_points": 17.72,
-        "percent_owned": 41.51,
+        "percent_owned": 45.61,
         "beats_your_weakest_by": 17.7,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -285,14 +308,21 @@
       "position": "K",
       "pro_team": "LAR",
       "projected_points": 14.21,
-      "sleeper_adds_24h": 493520
+      "sleeper_adds_24h": 361576
     },
     {
       "name": "Justin Tucker",
       "position": "K",
       "pro_team": "KC",
       "projected_points": 13.31,
-      "sleeper_adds_24h": 321708
+      "sleeper_adds_24h": 210936
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "pro_team": "LAR",
+      "projected_points": 6.68,
+      "sleeper_adds_24h": 124254
     }
   ],
   "trade_reviews": []
