@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:56:59.736240+00:00",
+  "generated_at": "2026-12-07T06:37:57.292046+00:00",
   "week": 13,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Where is Nas",
@@ -62,7 +62,7 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Devin Singletary (RB) is trending on Sleeper",
-      "detail": "1,245,222 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "674,586 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -148,7 +148,7 @@
         "name": "Austin Ekeler",
         "pro_team": "WSH",
         "projected_points": 10.34,
-        "percent_owned": 18.32,
+        "percent_owned": 18.31,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -164,7 +164,7 @@
         "name": "Josh Cameron",
         "pro_team": "JAX",
         "projected_points": 11.77,
-        "percent_owned": 46.37,
+        "percent_owned": 46.36,
         "beats_your_weakest_by": 11.8,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -178,7 +178,7 @@
         "name": "Malachi Fields",
         "pro_team": "NYG",
         "projected_points": 11.59,
-        "percent_owned": 52.33,
+        "percent_owned": 52.32,
         "beats_your_weakest_by": 11.6,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -192,7 +192,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 10.56,
-        "percent_owned": 36.6,
+        "percent_owned": 36.63,
         "beats_your_weakest_by": 10.6,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -230,7 +230,7 @@
         "name": "Eagles D/ST",
         "pro_team": "PHI",
         "projected_points": 17.73,
-        "percent_owned": 59.08,
+        "percent_owned": 59.2,
         "beats_your_weakest_by": 2.1,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -243,7 +243,7 @@
         "name": "Dominic Zvada",
         "pro_team": "NYG",
         "projected_points": 17.72,
-        "percent_owned": 49.45,
+        "percent_owned": 49.44,
         "beats_your_weakest_by": 17.7,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -254,7 +254,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 15.97,
-        "percent_owned": 55.9,
+        "percent_owned": 55.89,
         "beats_your_weakest_by": 16.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -265,7 +265,7 @@
         "name": "Jake Elliott",
         "pro_team": "PHI",
         "projected_points": 14.28,
-        "percent_owned": 7.18,
+        "percent_owned": 7.32,
         "beats_your_weakest_by": 14.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -280,14 +280,7 @@
       "position": "RB",
       "pro_team": "NYG",
       "projected_points": 14.59,
-      "sleeper_adds_24h": 1245222
-    },
-    {
-      "name": "Ameer Abdullah",
-      "position": "RB",
-      "pro_team": "JAX",
-      "projected_points": 9.6,
-      "sleeper_adds_24h": 106563
+      "sleeper_adds_24h": 674586
     }
   ],
   "trade_reviews": []
