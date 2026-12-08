@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:37:57.292046+00:00",
+  "generated_at": "2026-12-08T01:25:40.059023+00:00",
   "week": 13,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Where is Nas",
@@ -25,14 +25,6 @@
     "margin": -17.4
   },
   "top_actions": [
-    {
-      "category": "start_sit",
-      "urgent": true,
-      "impact": 0,
-      "headline": "Start Harrison Mevis over Harrison Butker",
-      "detail": "Harrison Butker is OUT",
-      "ref_id": "swap_0"
-    },
     {
       "category": "waiver",
       "urgent": false,
@@ -62,35 +54,19 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Devin Singletary (RB) is trending on Sleeper",
-      "detail": "674,586 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "28,575 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
-  "injury_flags": [
-    {
-      "player": "Harrison Butker",
-      "slot": "K",
-      "reason": "OUT",
-      "detail": "Coach's Decision"
-    }
-  ],
-  "start_sit": [
-    {
-      "slot": "K",
-      "sit": "Harrison Butker",
-      "sit_projected": 0,
-      "start": "Harrison Mevis",
-      "start_projected": 0,
-      "reason": "Harrison Butker is OUT"
-    }
-  ],
+  "injury_flags": [],
+  "start_sit": [],
   "waiver_targets": {
     "QB": [
       {
         "name": "Baker Mayfield",
         "pro_team": "TB",
         "projected_points": 31.17,
-        "percent_owned": 30.06,
+        "percent_owned": 30.05,
         "beats_your_weakest_by": 31.2,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -104,7 +80,7 @@
         "name": "J.J. McCarthy",
         "pro_team": "NYG",
         "projected_points": 30.35,
-        "percent_owned": 31.63,
+        "percent_owned": 31.55,
         "beats_your_weakest_by": 30.4,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -118,7 +94,7 @@
         "name": "Michael Penix Jr.",
         "pro_team": "ATL",
         "projected_points": 27.93,
-        "percent_owned": 8.63,
+        "percent_owned": 8.61,
         "beats_your_weakest_by": 27.9,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -134,7 +110,7 @@
         "name": "Devin Singletary",
         "pro_team": "NYG",
         "projected_points": 14.59,
-        "percent_owned": 41.0,
+        "percent_owned": 41.12,
         "beats_your_weakest_by": 5.0,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -148,7 +124,7 @@
         "name": "Austin Ekeler",
         "pro_team": "WSH",
         "projected_points": 10.34,
-        "percent_owned": 18.31,
+        "percent_owned": 18.3,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -164,7 +140,7 @@
         "name": "Josh Cameron",
         "pro_team": "JAX",
         "projected_points": 11.77,
-        "percent_owned": 46.36,
+        "percent_owned": 46.27,
         "beats_your_weakest_by": 11.8,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -178,7 +154,7 @@
         "name": "Malachi Fields",
         "pro_team": "NYG",
         "projected_points": 11.59,
-        "percent_owned": 52.32,
+        "percent_owned": 52.31,
         "beats_your_weakest_by": 11.6,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -192,7 +168,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 10.56,
-        "percent_owned": 36.63,
+        "percent_owned": 36.56,
         "beats_your_weakest_by": 10.6,
         "weakest_player": "Tre Tucker",
         "would_start_this_week": true,
@@ -208,7 +184,7 @@
         "name": "Packers D/ST",
         "pro_team": "GB",
         "projected_points": 18.24,
-        "percent_owned": 53.11,
+        "percent_owned": 53.03,
         "beats_your_weakest_by": 2.6,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -219,7 +195,7 @@
         "name": "Buccaneers D/ST",
         "pro_team": "TB",
         "projected_points": 17.79,
-        "percent_owned": 69.2,
+        "percent_owned": 69.07,
         "beats_your_weakest_by": 2.2,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -230,7 +206,7 @@
         "name": "Eagles D/ST",
         "pro_team": "PHI",
         "projected_points": 17.73,
-        "percent_owned": 59.2,
+        "percent_owned": 59.16,
         "beats_your_weakest_by": 2.1,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -243,7 +219,7 @@
         "name": "Dominic Zvada",
         "pro_team": "NYG",
         "projected_points": 17.72,
-        "percent_owned": 49.44,
+        "percent_owned": 49.38,
         "beats_your_weakest_by": 17.7,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -254,7 +230,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 15.97,
-        "percent_owned": 55.89,
+        "percent_owned": 55.74,
         "beats_your_weakest_by": 16.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -265,7 +241,7 @@
         "name": "Jake Elliott",
         "pro_team": "PHI",
         "projected_points": 14.28,
-        "percent_owned": 7.32,
+        "percent_owned": 7.34,
         "beats_your_weakest_by": 14.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -280,7 +256,7 @@
       "position": "RB",
       "pro_team": "NYG",
       "projected_points": 14.59,
-      "sleeper_adds_24h": 674586
+      "sleeper_adds_24h": 28575
     }
   ],
   "trade_reviews": []
