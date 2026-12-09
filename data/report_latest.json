@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:45:56.698022+00:00",
+  "generated_at": "2026-12-09T03:20:15.664796+00:00",
   "week": 14,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Ben's Brilliant Team (BC)",
@@ -53,8 +53,8 @@
       "category": "trending",
       "urgent": false,
       "impact": 0.5,
-      "headline": "Justin Tucker (K) is trending on Sleeper",
-      "detail": "79,272 adds in the last 24h - possibly worth a speculative add.",
+      "headline": "Cairo Santos (K) is trending on Sleeper",
+      "detail": "137,585 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -82,7 +82,7 @@
         "name": "Fernando Mendoza",
         "pro_team": "LV",
         "projected_points": 32.81,
-        "percent_owned": 28.19,
+        "percent_owned": 28.68,
         "beats_your_weakest_by": 32.8,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -96,7 +96,7 @@
         "name": "Shedeur Sanders",
         "pro_team": "CLE",
         "projected_points": 31.36,
-        "percent_owned": 7.0,
+        "percent_owned": 7.23,
         "beats_your_weakest_by": 31.4,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -107,17 +107,17 @@
         }
       },
       {
-        "name": "Baker Mayfield",
-        "pro_team": "TB",
-        "projected_points": 28.81,
-        "percent_owned": 29.97,
-        "beats_your_weakest_by": 28.8,
+        "name": "Tommy DeVito",
+        "pro_team": "NE",
+        "projected_points": 28.98,
+        "percent_owned": 2.12,
+        "beats_your_weakest_by": 29.0,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
-        "reason": "Projected for 28.8 pts this week - +28.8 more than your weakest rostered QB, Lamar Jackson (0.0 proj). Actually averaged 17.8 ppg over their last 3 games, for context. Note: that's still below your starting QB Joe Burrow (38.0 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
+        "reason": "Projected for 29.0 pts this week - +29.0 more than your weakest rostered QB, Lamar Jackson (0.0 proj). Actually averaged 18.2 ppg over their last 2 games, for context. Note: that's still below your starting QB Joe Burrow (38.0 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
         "recent_form": {
-          "avg_fantasy_points_ppr": 17.79,
-          "games_sample": 3
+          "avg_fantasy_points_ppr": 18.21,
+          "games_sample": 2
         }
       }
     ],
@@ -126,7 +126,7 @@
         "name": "Justice Hill",
         "pro_team": "BAL",
         "projected_points": 11.56,
-        "percent_owned": 32.13,
+        "percent_owned": 32.7,
         "beats_your_weakest_by": 1.1,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -142,7 +142,7 @@
         "name": "Deebo Samuel Sr.",
         "pro_team": "SF",
         "projected_points": 14.15,
-        "percent_owned": 82.34,
+        "percent_owned": 82.72,
         "beats_your_weakest_by": 14.2,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -156,7 +156,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 11.78,
-        "percent_owned": 36.43,
+        "percent_owned": 37.03,
         "beats_your_weakest_by": 11.8,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -170,7 +170,7 @@
         "name": "Malachi Fields",
         "pro_team": "NYG",
         "projected_points": 10.63,
-        "percent_owned": 51.61,
+        "percent_owned": 52.08,
         "beats_your_weakest_by": 10.6,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -186,7 +186,7 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 8.83,
-        "percent_owned": 3.13,
+        "percent_owned": 3.18,
         "beats_your_weakest_by": 1.1,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -200,7 +200,7 @@
         "name": "Cade Otton",
         "pro_team": "TB",
         "projected_points": 8.44,
-        "percent_owned": 15.74,
+        "percent_owned": 15.96,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -214,7 +214,7 @@
         "name": "Dallas Goedert",
         "pro_team": "PHI",
         "projected_points": 8.28,
-        "percent_owned": 62.09,
+        "percent_owned": 62.08,
         "beats_your_weakest_by": 0.5,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -230,7 +230,7 @@
         "name": "Jason Sanders",
         "pro_team": "NYJ",
         "projected_points": 18.38,
-        "percent_owned": 15.03,
+        "percent_owned": 15.26,
         "beats_your_weakest_by": 18.4,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -241,7 +241,7 @@
         "name": "Andre Szmyt",
         "pro_team": "CLE",
         "projected_points": 17.17,
-        "percent_owned": 7.72,
+        "percent_owned": 7.81,
         "beats_your_weakest_by": 17.2,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -252,7 +252,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 16.99,
-        "percent_owned": 54.8,
+        "percent_owned": 55.04,
         "beats_your_weakest_by": 17.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -263,25 +263,25 @@
   },
   "trending_adds": [
     {
-      "name": "Justin Tucker",
-      "position": "K",
-      "pro_team": "KC",
-      "projected_points": 16.29,
-      "sleeper_adds_24h": 79272
-    },
-    {
       "name": "Cairo Santos",
       "position": "K",
       "pro_team": "CHI",
       "projected_points": 16.92,
-      "sleeper_adds_24h": 74949
+      "sleeper_adds_24h": 137585
+    },
+    {
+      "name": "Justin Tucker",
+      "position": "K",
+      "pro_team": "KC",
+      "projected_points": 16.29,
+      "sleeper_adds_24h": 125088
     },
     {
       "name": "Justice Hill",
       "position": "RB",
       "pro_team": "BAL",
       "projected_points": 11.56,
-      "sleeper_adds_24h": 71775
+      "sleeper_adds_24h": 106092
     }
   ],
   "trade_reviews": []
