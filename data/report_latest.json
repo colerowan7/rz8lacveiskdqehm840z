@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:04:49.776269+00:00",
+  "generated_at": "2026-12-10T13:21:07.475432+00:00",
   "week": 14,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Ben's Brilliant Team (BC)",
@@ -50,11 +50,19 @@
       "ref_id": "swap_0"
     },
     {
+      "category": "injury_watch",
+      "urgent": false,
+      "impact": 3,
+      "headline": "Joe Burrow (QB): QUESTIONABLE",
+      "detail": "Ankle",
+      "ref_id": "injury_1"
+    },
+    {
       "category": "trending",
       "urgent": false,
       "impact": 0.5,
       "headline": "Cairo Santos (K) is trending on Sleeper",
-      "detail": "198,744 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "148,092 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -64,6 +72,12 @@
       "slot": "WR",
       "reason": "BYE_WEEK",
       "detail": null
+    },
+    {
+      "player": "Joe Burrow",
+      "slot": "QB",
+      "reason": "QUESTIONABLE",
+      "detail": "Ankle"
     }
   ],
   "start_sit": [
@@ -82,7 +96,7 @@
         "name": "Fernando Mendoza",
         "pro_team": "LV",
         "projected_points": 32.81,
-        "percent_owned": 37.08,
+        "percent_owned": 40.02,
         "beats_your_weakest_by": 32.8,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -96,7 +110,7 @@
         "name": "Shedeur Sanders",
         "pro_team": "CLE",
         "projected_points": 31.33,
-        "percent_owned": 18.82,
+        "percent_owned": 21.58,
         "beats_your_weakest_by": 31.3,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -110,7 +124,7 @@
         "name": "Tommy DeVito",
         "pro_team": "NE",
         "projected_points": 28.98,
-        "percent_owned": 2.83,
+        "percent_owned": 3.07,
         "beats_your_weakest_by": 29.0,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -126,7 +140,7 @@
         "name": "Justice Hill",
         "pro_team": "BAL",
         "projected_points": 11.56,
-        "percent_owned": 37.91,
+        "percent_owned": 39.98,
         "beats_your_weakest_by": 1.1,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -142,7 +156,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 11.78,
-        "percent_owned": 38.35,
+        "percent_owned": 39.19,
         "beats_your_weakest_by": 11.8,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -156,7 +170,7 @@
         "name": "Pat Bryant",
         "pro_team": "DEN",
         "projected_points": 11.55,
-        "percent_owned": 31.09,
+        "percent_owned": 36.28,
         "beats_your_weakest_by": 11.6,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -170,7 +184,7 @@
         "name": "Malachi Fields",
         "pro_team": "NYG",
         "projected_points": 10.63,
-        "percent_owned": 45.7,
+        "percent_owned": 44.46,
         "beats_your_weakest_by": 10.6,
         "weakest_player": "George Pickens",
         "would_start_this_week": true,
@@ -186,7 +200,7 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 8.83,
-        "percent_owned": 3.82,
+        "percent_owned": 4.22,
         "beats_your_weakest_by": 1.1,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -200,7 +214,7 @@
         "name": "Cade Otton",
         "pro_team": "TB",
         "projected_points": 8.44,
-        "percent_owned": 20.43,
+        "percent_owned": 22.09,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -214,7 +228,7 @@
         "name": "Dallas Goedert",
         "pro_team": "PHI",
         "projected_points": 8.28,
-        "percent_owned": 61.55,
+        "percent_owned": 61.3,
         "beats_your_weakest_by": 0.5,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -230,7 +244,7 @@
         "name": "Jason Sanders",
         "pro_team": "NYJ",
         "projected_points": 18.38,
-        "percent_owned": 27.07,
+        "percent_owned": 31.28,
         "beats_your_weakest_by": 18.4,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -241,7 +255,7 @@
         "name": "Andre Szmyt",
         "pro_team": "CLE",
         "projected_points": 17.17,
-        "percent_owned": 8.69,
+        "percent_owned": 9.17,
         "beats_your_weakest_by": 17.2,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -252,7 +266,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 16.99,
-        "percent_owned": 47.9,
+        "percent_owned": 46.38,
         "beats_your_weakest_by": 17.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -267,14 +281,21 @@
       "position": "K",
       "pro_team": "CHI",
       "projected_points": 16.92,
-      "sleeper_adds_24h": 198744
+      "sleeper_adds_24h": 148092
     },
     {
       "name": "Justin Tucker",
       "position": "K",
       "pro_team": "KC",
       "projected_points": 16.29,
-      "sleeper_adds_24h": 147336
+      "sleeper_adds_24h": 129660
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "pro_team": "LAR",
+      "projected_points": 7.65,
+      "sleeper_adds_24h": 82881
     }
   ],
   "trade_reviews": []
