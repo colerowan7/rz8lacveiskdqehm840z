@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:58:25.145921+00:00",
+  "generated_at": "2026-12-16T16:46:32.989111+00:00",
   "week": 15,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Isabout to Win (IP)",
@@ -37,6 +37,14 @@
       "category": "waiver",
       "urgent": false,
       "impact": 14.0,
+      "headline": "Add Sean Tucker (RB) - would start immediately",
+      "detail": "Projected for 17.0 pts this week - +14.0 more than your weakest rostered RB, Keaton Mitchell (3.0 proj). Actually averaged 1.4 ppg over their last 3 games, for context. This would actually start over your starting RB Saquon Barkley (9.5 proj) - real points, not just bench depth.",
+      "ref_id": "waiver_RB_0"
+    },
+    {
+      "category": "waiver",
+      "urgent": false,
+      "impact": 14.0,
       "headline": "Add Pat Bryant (WR) - would start immediately",
       "detail": "Projected for 14.0 pts this week - +14.0 more than your weakest rostered WR, Malik Washington (0.0 proj). Actually averaged 19.2 ppg over their last 3 games, for context. This would actually start over your starting WR Xavier Worthy (6.2 proj) - real points, not just bench depth.",
       "ref_id": "waiver_WR_0"
@@ -62,7 +70,7 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Jason Sanders (K) is trending on Sleeper",
-      "detail": "321,970 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "420,965 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -83,7 +91,7 @@
         "name": "Anthony Richardson Sr.",
         "pro_team": "IND",
         "projected_points": 34.42,
-        "percent_owned": 11.87,
+        "percent_owned": 35.48,
         "beats_your_weakest_by": 34.4,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -96,8 +104,8 @@
       {
         "name": "Baker Mayfield",
         "pro_team": "TB",
-        "projected_points": 33.82,
-        "percent_owned": 28.65,
+        "projected_points": 33.76,
+        "percent_owned": 33.55,
         "beats_your_weakest_by": 33.8,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -111,7 +119,7 @@
         "name": "Shedeur Sanders",
         "pro_team": "CLE",
         "projected_points": 31.75,
-        "percent_owned": 27.31,
+        "percent_owned": 27.76,
         "beats_your_weakest_by": 31.8,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -124,10 +132,24 @@
     ],
     "RB": [
       {
+        "name": "Sean Tucker",
+        "pro_team": "TB",
+        "projected_points": 17.02,
+        "percent_owned": 30.83,
+        "beats_your_weakest_by": 14.0,
+        "weakest_player": "Keaton Mitchell",
+        "would_start_this_week": true,
+        "reason": "Projected for 17.0 pts this week - +14.0 more than your weakest rostered RB, Keaton Mitchell (3.0 proj). Actually averaged 1.4 ppg over their last 3 games, for context. This would actually start over your starting RB Saquon Barkley (9.5 proj) - real points, not just bench depth.",
+        "recent_form": {
+          "avg_fantasy_points_ppr": 1.43,
+          "games_sample": 3
+        }
+      },
+      {
         "name": "Justice Hill",
         "pro_team": "BAL",
         "projected_points": 8.95,
-        "percent_owned": 42.82,
+        "percent_owned": 42.47,
         "beats_your_weakest_by": 5.9,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -141,7 +163,7 @@
         "name": "Emanuel Wilson",
         "pro_team": "SEA",
         "projected_points": 8.73,
-        "percent_owned": 29.9,
+        "percent_owned": 29.17,
         "beats_your_weakest_by": 5.7,
         "weakest_player": "Keaton Mitchell",
         "would_start_this_week": false,
@@ -150,20 +172,6 @@
           "avg_fantasy_points_ppr": 9.2,
           "games_sample": 2
         }
-      },
-      {
-        "name": "Austin Ekeler",
-        "pro_team": "WSH",
-        "projected_points": 8.65,
-        "percent_owned": 15.04,
-        "beats_your_weakest_by": 5.6,
-        "weakest_player": "Keaton Mitchell",
-        "would_start_this_week": false,
-        "reason": "Projected for 8.7 pts this week - +5.6 more than your weakest rostered RB, Keaton Mitchell (3.0 proj). Actually averaged 7.0 ppg over their last 3 games, for context. Note: that's still below your starting RB Saquon Barkley (9.5 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
-        "recent_form": {
-          "avg_fantasy_points_ppr": 6.97,
-          "games_sample": 3
-        }
       }
     ],
     "WR": [
@@ -171,7 +179,7 @@
         "name": "Pat Bryant",
         "pro_team": "DEN",
         "projected_points": 13.98,
-        "percent_owned": 42.77,
+        "percent_owned": 53.47,
         "beats_your_weakest_by": 14.0,
         "weakest_player": "Malik Washington",
         "would_start_this_week": true,
@@ -185,7 +193,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 12.48,
-        "percent_owned": 40.77,
+        "percent_owned": 40.19,
         "beats_your_weakest_by": 12.5,
         "weakest_player": "Malik Washington",
         "would_start_this_week": true,
@@ -199,7 +207,7 @@
         "name": "Konata Mumpfield",
         "pro_team": "LAR",
         "projected_points": 12.11,
-        "percent_owned": 22.1,
+        "percent_owned": 24.03,
         "beats_your_weakest_by": 12.1,
         "weakest_player": "Malik Washington",
         "would_start_this_week": true,
@@ -215,7 +223,7 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 9.59,
-        "percent_owned": 6.56,
+        "percent_owned": 6.69,
         "beats_your_weakest_by": 0.8,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -229,7 +237,7 @@
         "name": "Tyler Higbee",
         "pro_team": "LAR",
         "projected_points": 9.48,
-        "percent_owned": 7.78,
+        "percent_owned": 10.36,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -245,7 +253,7 @@
         "name": "Buccaneers D/ST",
         "pro_team": "TB",
         "projected_points": 19.08,
-        "percent_owned": 59.21,
+        "percent_owned": 64.62,
         "beats_your_weakest_by": 1.6,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -256,7 +264,7 @@
         "name": "Commanders D/ST",
         "pro_team": "WSH",
         "projected_points": 18.41,
-        "percent_owned": 20.61,
+        "percent_owned": 23.75,
         "beats_your_weakest_by": 0.9,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -267,7 +275,7 @@
         "name": "Jets D/ST",
         "pro_team": "NYJ",
         "projected_points": 18.38,
-        "percent_owned": 12.86,
+        "percent_owned": 22.09,
         "beats_your_weakest_by": 0.9,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -280,7 +288,7 @@
         "name": "Jason Sanders",
         "pro_team": "NYJ",
         "projected_points": 22.81,
-        "percent_owned": 42.79,
+        "percent_owned": 55.3,
         "beats_your_weakest_by": 22.8,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -291,7 +299,7 @@
         "name": "Drew Stevens",
         "pro_team": "WSH",
         "projected_points": 18.88,
-        "percent_owned": 42.85,
+        "percent_owned": 42.52,
         "beats_your_weakest_by": 18.9,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -302,7 +310,7 @@
         "name": "Chris Boswell",
         "pro_team": "PIT",
         "projected_points": 17.12,
-        "percent_owned": 60.16,
+        "percent_owned": 60.51,
         "beats_your_weakest_by": 17.1,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -317,21 +325,21 @@
       "position": "K",
       "pro_team": "NYJ",
       "projected_points": 22.81,
-      "sleeper_adds_24h": 321970
+      "sleeper_adds_24h": 420965
     },
     {
       "name": "Tyler Higbee",
       "position": "TE",
       "pro_team": "LAR",
       "projected_points": 9.48,
-      "sleeper_adds_24h": 180774
+      "sleeper_adds_24h": 189774
     },
     {
       "name": "Justice Hill",
       "position": "RB",
       "pro_team": "BAL",
       "projected_points": 8.95,
-      "sleeper_adds_24h": 105732
+      "sleeper_adds_24h": 141921
     }
   ],
   "trade_reviews": []
