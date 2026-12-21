@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:10:41.210893+00:00",
+  "generated_at": "2026-12-21T04:19:54.241782+00:00",
   "week": 15,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Isabout to Win (IP)",
@@ -62,7 +62,7 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Brandon McManus (K) is trending on Sleeper",
-      "detail": "102,632 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "90,016 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -176,7 +176,7 @@
         "name": "Konata Mumpfield",
         "pro_team": "LAR",
         "projected_points": 12.11,
-        "percent_owned": 26.63,
+        "percent_owned": 26.64,
         "beats_your_weakest_by": 12.1,
         "weakest_player": "Malik Washington",
         "would_start_this_week": true,
@@ -220,7 +220,7 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 9.59,
-        "percent_owned": 7.01,
+        "percent_owned": 7.02,
         "beats_your_weakest_by": 1.0,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -234,7 +234,7 @@
         "name": "Tyler Higbee",
         "pro_team": "LAR",
         "projected_points": 9.48,
-        "percent_owned": 13.89,
+        "percent_owned": 13.92,
         "beats_your_weakest_by": 0.8,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -272,7 +272,7 @@
         "name": "Jets D/ST",
         "pro_team": "NYJ",
         "projected_points": 18.24,
-        "percent_owned": 33.36,
+        "percent_owned": 33.39,
         "beats_your_weakest_by": 0.7,
         "weakest_player": "Jaguars D/ST",
         "would_start_this_week": true,
@@ -296,7 +296,7 @@
         "name": "Justin Tucker",
         "pro_team": "KC",
         "projected_points": 17.05,
-        "percent_owned": 11.87,
+        "percent_owned": 12.04,
         "beats_your_weakest_by": 17.1,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -307,7 +307,7 @@
         "name": "Brandon McManus",
         "pro_team": "LAR",
         "projected_points": 16.96,
-        "percent_owned": 4.41,
+        "percent_owned": 4.43,
         "beats_your_weakest_by": 17.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -322,14 +322,14 @@
       "position": "K",
       "pro_team": "LAR",
       "projected_points": 16.96,
-      "sleeper_adds_24h": 102632
+      "sleeper_adds_24h": 90016
     },
     {
       "name": "Tyler Higbee",
       "position": "TE",
       "pro_team": "LAR",
       "projected_points": 9.48,
-      "sleeper_adds_24h": 48294
+      "sleeper_adds_24h": 40995
     }
   ],
   "trade_reviews": []
