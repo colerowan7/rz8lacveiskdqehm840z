@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:27:01.254238+00:00",
+  "generated_at": "2026-12-22T00:07:22.627076+00:00",
   "week": 15,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Isabout to Win (IP)",
@@ -25,6 +25,14 @@
     "margin": 28.8
   },
   "top_actions": [
+    {
+      "category": "start_sit",
+      "urgent": true,
+      "impact": 0,
+      "headline": "Start Harrison Mevis over Harrison Butker",
+      "detail": "Harrison Butker is OUT",
+      "ref_id": "swap_0"
+    },
     {
       "category": "waiver",
       "urgent": false,
@@ -61,13 +69,29 @@
       "category": "trending",
       "urgent": false,
       "impact": 0.5,
-      "headline": "Brandon McManus (K) is trending on Sleeper",
-      "detail": "82,528 adds in the last 24h - possibly worth a speculative add.",
+      "headline": "Colby Parkinson (TE) is trending on Sleeper",
+      "detail": "16,308 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
-  "injury_flags": [],
-  "start_sit": [],
+  "injury_flags": [
+    {
+      "player": "Harrison Butker",
+      "slot": "K",
+      "reason": "OUT",
+      "detail": null
+    }
+  ],
+  "start_sit": [
+    {
+      "slot": "K",
+      "sit": "Harrison Butker",
+      "sit_projected": 0,
+      "start": "Harrison Mevis",
+      "start_projected": 0,
+      "reason": "Harrison Butker is OUT"
+    }
+  ],
   "waiver_targets": {
     "QB": [
       {
@@ -220,7 +244,7 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 9.59,
-        "percent_owned": 7.03,
+        "percent_owned": 7.04,
         "beats_your_weakest_by": 1.0,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
@@ -296,7 +320,7 @@
         "name": "Justin Tucker",
         "pro_team": "KC",
         "projected_points": 17.05,
-        "percent_owned": 12.13,
+        "percent_owned": 12.21,
         "beats_your_weakest_by": 17.1,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -318,25 +342,11 @@
   },
   "trending_adds": [
     {
-      "name": "Brandon McManus",
-      "position": "K",
-      "pro_team": "LAR",
-      "projected_points": 16.96,
-      "sleeper_adds_24h": 82528
-    },
-    {
-      "name": "Tyler Higbee",
+      "name": "Colby Parkinson",
       "position": "TE",
       "pro_team": "LAR",
-      "projected_points": 9.48,
-      "sleeper_adds_24h": 34758
-    },
-    {
-      "name": "Justin Tucker",
-      "position": "K",
-      "pro_team": "KC",
-      "projected_points": 17.05,
-      "sleeper_adds_24h": 29040
+      "projected_points": 9.59,
+      "sleeper_adds_24h": 16308
     }
   ],
   "trade_reviews": []
