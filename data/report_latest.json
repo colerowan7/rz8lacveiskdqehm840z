@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:55:53.721173+00:00",
+  "generated_at": "2026-12-28T05:01:50.122301+00:00",
   "week": 16,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Tokyo 5XL returns (BA)",
@@ -71,7 +71,7 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Justice Hill (RB) is trending on Sleeper",
-      "detail": "50,796 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "60,975 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -307,7 +307,7 @@
         "name": "Jake Bates",
         "pro_team": "DET",
         "projected_points": 17.33,
-        "percent_owned": 73.93,
+        "percent_owned": 73.94,
         "beats_your_weakest_by": 17.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -333,7 +333,7 @@
       "position": "RB",
       "pro_team": "BAL",
       "projected_points": 11.17,
-      "sleeper_adds_24h": 50796
+      "sleeper_adds_24h": 60975
     }
   ],
   "trade_reviews": []
