@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:44:08.620547+00:00",
+  "generated_at": "2026-12-29T01:32:04.231869+00:00",
   "week": 16,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Tokyo 5XL returns (BA)",
@@ -26,14 +26,6 @@
     "margin": -31.7
   },
   "top_actions": [
-    {
-      "category": "start_sit",
-      "urgent": true,
-      "impact": 0,
-      "headline": "Start Harrison Mevis over Harrison Butker",
-      "detail": "Harrison Butker is OUT",
-      "ref_id": "swap_0"
-    },
     {
       "category": "waiver",
       "urgent": false,
@@ -71,28 +63,12 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Justice Hill (RB) is trending on Sleeper",
-      "detail": "68,040 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "52,632 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
-  "injury_flags": [
-    {
-      "player": "Harrison Butker",
-      "slot": "K",
-      "reason": "OUT",
-      "detail": "Coach's Decision"
-    }
-  ],
-  "start_sit": [
-    {
-      "slot": "K",
-      "sit": "Harrison Butker",
-      "sit_projected": 0,
-      "start": "Harrison Mevis",
-      "start_projected": 0,
-      "reason": "Harrison Butker is OUT"
-    }
-  ],
+  "injury_flags": [],
+  "start_sit": [],
   "waiver_targets": {
     "QB": [
       {
@@ -307,7 +283,7 @@
         "name": "Jake Bates",
         "pro_team": "DET",
         "projected_points": 17.33,
-        "percent_owned": 73.95,
+        "percent_owned": 73.96,
         "beats_your_weakest_by": 17.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -333,7 +309,7 @@
       "position": "RB",
       "pro_team": "BAL",
       "projected_points": 11.17,
-      "sleeper_adds_24h": 68040
+      "sleeper_adds_24h": 52632
     }
   ],
   "trade_reviews": []
