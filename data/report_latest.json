@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:37:10.750465+00:00",
+  "generated_at": "2027-01-01T23:18:36.439230+00:00",
   "week": 17,
   "my_team": "Fourth and Cole (CR)",
   "opponent_team": "Junkyard Dawgs (JK)",
@@ -21,11 +21,19 @@
     ]
   },
   "matchup_projection": {
-    "my_projected": 149.3,
+    "my_projected": 154.0,
     "opponent_projected": 191.9,
-    "margin": -42.7
+    "margin": -37.9
   },
   "top_actions": [
+    {
+      "category": "start_sit",
+      "urgent": true,
+      "impact": 0,
+      "headline": "Start Harrison Mevis over Harrison Butker",
+      "detail": "Harrison Butker is OUT",
+      "ref_id": "swap_0"
+    },
     {
       "category": "waiver",
       "urgent": false,
@@ -63,7 +71,7 @@
       "urgent": false,
       "impact": 0.5,
       "headline": "Justice Hill (RB) is trending on Sleeper",
-      "detail": "116,631 adds in the last 24h - possibly worth a speculative add.",
+      "detail": "62,262 adds in the last 24h - possibly worth a speculative add.",
       "ref_id": null
     }
   ],
@@ -73,16 +81,31 @@
       "slot": "RB",
       "reason": "QUESTIONABLE",
       "detail": null
+    },
+    {
+      "player": "Harrison Butker",
+      "slot": "K",
+      "reason": "OUT",
+      "detail": "Personal"
     }
   ],
-  "start_sit": [],
+  "start_sit": [
+    {
+      "slot": "K",
+      "sit": "Harrison Butker",
+      "sit_projected": 0,
+      "start": "Harrison Mevis",
+      "start_projected": 0,
+      "reason": "Harrison Butker is OUT"
+    }
+  ],
   "waiver_targets": {
     "QB": [
       {
         "name": "Jameis Winston",
         "pro_team": "NYG",
         "projected_points": 32.63,
-        "percent_owned": 12.27,
+        "percent_owned": 12.87,
         "beats_your_weakest_by": 32.6,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -96,7 +119,7 @@
         "name": "Shedeur Sanders",
         "pro_team": "CLE",
         "projected_points": 31.27,
-        "percent_owned": 25.76,
+        "percent_owned": 25.8,
         "beats_your_weakest_by": 31.3,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -110,7 +133,7 @@
         "name": "Spencer Rattler",
         "pro_team": "NO",
         "projected_points": 31.18,
-        "percent_owned": 15.41,
+        "percent_owned": 15.74,
         "beats_your_weakest_by": 31.2,
         "weakest_player": "Lamar Jackson",
         "would_start_this_week": false,
@@ -140,7 +163,7 @@
         "name": "Audric Estime",
         "pro_team": "NO",
         "projected_points": 12.28,
-        "percent_owned": 32.09,
+        "percent_owned": 32.26,
         "beats_your_weakest_by": 12.3,
         "weakest_player": "Saquon Barkley",
         "would_start_this_week": true,
@@ -154,7 +177,7 @@
         "name": "Tyrone Tracy Jr.",
         "pro_team": "NYG",
         "projected_points": 11.33,
-        "percent_owned": 10.91,
+        "percent_owned": 11.45,
         "beats_your_weakest_by": 11.3,
         "weakest_player": "Saquon Barkley",
         "would_start_this_week": true,
@@ -170,7 +193,7 @@
         "name": "Caleb Douglas",
         "pro_team": "MIA",
         "projected_points": 14.13,
-        "percent_owned": 46.13,
+        "percent_owned": 47.27,
         "beats_your_weakest_by": 14.1,
         "weakest_player": "Xavier Worthy",
         "would_start_this_week": true,
@@ -184,7 +207,7 @@
         "name": "Harrison Wallace III",
         "pro_team": "ARI",
         "projected_points": 12.93,
-        "percent_owned": 28.13,
+        "percent_owned": 28.88,
         "beats_your_weakest_by": 12.9,
         "weakest_player": "Xavier Worthy",
         "would_start_this_week": true,
@@ -198,7 +221,7 @@
         "name": "Konata Mumpfield",
         "pro_team": "LAR",
         "projected_points": 12.67,
-        "percent_owned": 28.37,
+        "percent_owned": 29.38,
         "beats_your_weakest_by": 12.7,
         "weakest_player": "Xavier Worthy",
         "would_start_this_week": true,
@@ -214,13 +237,27 @@
         "name": "Colby Parkinson",
         "pro_team": "LAR",
         "projected_points": 9.82,
-        "percent_owned": 9.75,
+        "percent_owned": 9.9,
         "beats_your_weakest_by": 0.8,
         "weakest_player": "Kyle Pitts Sr.",
         "would_start_this_week": false,
         "reason": "Projected for 9.8 pts this week - +0.8 more than your weakest rostered TE, Kyle Pitts Sr. (9.0 proj). Actually averaged 10.1 ppg over their last 3 games, for context. Note: that's still below your starting TE Travis Kelce (15.8 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
         "recent_form": {
           "avg_fantasy_points_ppr": 10.13,
+          "games_sample": 3
+        }
+      },
+      {
+        "name": "Gunnar Helm",
+        "pro_team": "TEN",
+        "projected_points": 9.11,
+        "percent_owned": 16.29,
+        "beats_your_weakest_by": 0.1,
+        "weakest_player": "Kyle Pitts Sr.",
+        "would_start_this_week": false,
+        "reason": "Projected for 9.1 pts this week - +0.1 more than your weakest rostered TE, Kyle Pitts Sr. (9.0 proj). Actually averaged 10.5 ppg over their last 3 games, for context. Note: that's still below your starting TE Travis Kelce (15.8 proj), so they'd sit on your bench scoring nothing unless something changes - this is a depth add / stash, not an immediate lineup upgrade.",
+        "recent_form": {
+          "avg_fantasy_points_ppr": 10.53,
           "games_sample": 3
         }
       }
@@ -230,7 +267,7 @@
         "name": "Tyler Bass",
         "pro_team": "BUF",
         "projected_points": 17.04,
-        "percent_owned": 83.28,
+        "percent_owned": 83.31,
         "beats_your_weakest_by": 17.0,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -241,7 +278,7 @@
         "name": "Justin Tucker",
         "pro_team": "KC",
         "projected_points": 16.73,
-        "percent_owned": 14.92,
+        "percent_owned": 15.14,
         "beats_your_weakest_by": 16.7,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -252,7 +289,7 @@
         "name": "Eddy Pineiro",
         "pro_team": "SF",
         "projected_points": 16.32,
-        "percent_owned": 30.38,
+        "percent_owned": 30.42,
         "beats_your_weakest_by": 16.3,
         "weakest_player": "Harrison Butker",
         "would_start_this_week": true,
@@ -267,14 +304,14 @@
       "position": "RB",
       "pro_team": "BAL",
       "projected_points": 14.15,
-      "sleeper_adds_24h": 116631
+      "sleeper_adds_24h": 62262
     },
     {
       "name": "Justin Tucker",
       "position": "K",
       "pro_team": "KC",
       "projected_points": 16.73,
-      "sleeper_adds_24h": 62688
+      "sleeper_adds_24h": 50430
     }
   ],
   "trade_reviews": []
